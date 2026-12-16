@@ -1,0 +1,20 @@
+package Java_basics;
+
+public class InstanceVariablex {
+	
+	 int age = 14;
+	 String Name = "Jawaharr";
+	
+ public static void main(String[] args) {
+	
+
+	 InstanceVariablex i1 = new InstanceVariablex();
+	 
+    System.out.println(i1.age);
+    System.out.println(i1.Name);
+
+	 
+}
+ 
+ 
+}

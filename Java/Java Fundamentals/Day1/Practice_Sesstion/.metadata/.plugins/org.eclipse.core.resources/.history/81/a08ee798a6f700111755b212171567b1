@@ -1,0 +1,40 @@
+package Java_basics;
+
+public class InstanceVariablex {
+
+	int age;                        // instance variable
+	String Name = "Jawaharr";
+	
+	
+//constructor
+//	public InstanceVariablex() {
+//
+//		this.age = 12;
+//	}
+
+	// main method
+	public static void main(String[] args) {
+
+		InstanceVariablex li = new InstanceVariablex();
+
+		li.age = 33; 			//local variable
+
+		System.out.println(li.age);
+		System.out.println(li.Name);
+
+		li.Test();
+
+	}
+
+	void Test() {
+
+		InstanceVariablex li = new InstanceVariablex();
+
+		System.out.println(li.age);
+		System.out.println(li.Name);
+
+	}
+
+}
+
+// 
